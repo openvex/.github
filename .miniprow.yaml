@@ -31,7 +31,7 @@ policy:
         uri: git+https://github.com/carabiner-dev/policies#gitsign/gitsign-commit-signature.hjson
       identities:
         - "sigstore::https://accounts.google.com::puerco@carabiner.dev"
-        - "sigstore::https://auth.carabiner.dev::puerco@users.carabiner.dev"
+        - "sigstore::https://auth.carabiner.dev::user:puerco@users.carabiner.dev"
       collectors:
         - "gitsign:https://github.com/${MINIPROW_BASE_ORG}/${MINIPROW_BASE_REPO}@${MINIPROW_PR_HEAD_COMMIT}"
 
@@ -44,6 +44,6 @@ tagger:
           uri: git+https://github.com/carabiner-dev/policies#gitsign/gitsign-commit-signature.hjson
         identities:
           - "sigstore::https://accounts.google.com::puerco@carabiner.dev"
-          - "sigstore::https://auth.carabiner.dev::puerco@users.carabiner.dev"
+          - "sigstore::https://auth.carabiner.dev::user:puerco@users.carabiner.dev"
         collectors:
           - "gitsign:https://github.com/${MINIPROW_BASE_ORG}/${MINIPROW_BASE_REPO}@${MINIPROW_PR_HEAD_COMMIT}"
